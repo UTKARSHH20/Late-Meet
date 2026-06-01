@@ -326,6 +326,12 @@ Late Meet follows a strict **BYOK (Bring Your Own Key)** model with **local-only
 
 If you discover a security vulnerability, **please do not open a public issue**. Report it privately to **chakrabortyshouri@gmail.com**.
 
+## 👥 Contributors
+
+A huge thanks to all our amazing contributors!
+
+- [Pratikshya32](https://github.com/Pratikshya32)
+
 ---
 
 ## 📜 License
